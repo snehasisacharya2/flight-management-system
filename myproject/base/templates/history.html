@@ -1,0 +1,16 @@
+{% extends 'main.html' %}
+{% block content %}
+
+<h2>Your Bookings</h2>
+
+{% for b in bookings %}
+<div class="card">
+    <h3>{{ b.flight.company }}</h3>
+    <p><b>Route:</b> {{ b.flight.from_place }} → {{ b.flight.to_place }}</p>
+    <p><b>Passenger Name:</b> {{ b.name }}</p>
+</div>
+{% empty %}
+    <p style="text-align: center;">No booking history found.</p>
+{% endfor %}
+
+{% endblock %}

@@ -1,0 +1,210 @@
+/* ==========================================================================
+   1. GLOBAL RESET & BASE STYLES
+   ========================================================================== */
+* {
+    box-sizing: border-box; /* Crucial: Ensures padding doesn't push width: 100% inputs past containers */
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f6f8fa;
+    color: #333333;
+    line-height: 1.6;
+}
+
+h2 {
+    text-align: center;
+    color: #1a2a3a;
+    font-weight: 600;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+}
+
+/* ==========================================================================
+   2. NAVBAR
+   ========================================================================== */
+nav {
+    background: linear-gradient(135deg, #0052cc, #00c6ff);
+    padding: 15px 40px;
+    color: white;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+nav h2 {
+    display: inline;
+    margin: 0;
+    margin-right: auto; /* Smart alignment: Pushes your dynamic link items to the far right */
+    font-size: 1.5rem;
+    color: white;
+    letter-spacing: 0.5px;
+}
+
+nav a {
+    color: rgba(255, 255, 255, 0.9);
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: all 0.25s ease;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    color: white;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* ==========================================================================
+   3. LAYOUT CONTAINER
+   ========================================================================== */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+/* ==========================================================================
+   4. CARD (FLIGHT BOX LISTINGS)
+   ========================================================================== */
+.card {
+    background: white;
+    padding: 24px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    border-left: 6px solid #0052cc;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px); /* Sleek lift interaction on hover */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+    margin: 0 0 12px 0;
+    color: #0052cc;
+    font-size: 1.35rem;
+}
+
+.card p {
+    margin: 6px 0;
+    color: #555555;
+    font-size: 0.95rem;
+}
+
+.card b {
+    color: #1a2a3a;
+}
+
+/* ==========================================================================
+   5. BOOKING & AUTH FORM BOX CONTAINER
+   ========================================================================== */
+.form-box {
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 500px; /* Adapts perfectly to mobile and desktop screens */
+    margin: 30px auto;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+/* Cleans up paragraphs and data lists inside form containers */
+.form-box p {
+    font-size: 0.95rem;
+    color: #4a5568;
+    margin-bottom: 15px;
+}
+
+.form-box hr {
+    border: 0;
+    height: 1px;
+    background: #eef2f5;
+    margin: 20px 0;
+}
+
+/* ==========================================================================
+   6. FORM INPUTS & STRUCTURAL CONTROLS
+   ========================================================================== */
+form input {
+    width: 100%;
+    padding: 12px 16px;
+    margin-top: 4px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccd6e0;
+    font-size: 0.95rem;
+    background-color: #fafbfc;
+    transition: all 0.2s ease;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #0052cc;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(0, 82, 204, 0.15); /* Modern soft outer ring on selection */
+}
+
+/* Adds premium typography formatting to layout labels automatically */
+form label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #4a5568;
+    margin-bottom: 2px;
+    text-align: left;
+}
+
+/* ==========================================================================
+   7. PREMIUM INTERACTIVE BUTTONS
+   ========================================================================== */
+button {
+    padding: 12px 24px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 6px rgba(40, 167, 69, 0.12);
+}
+
+button:hover {
+    background-color: #218838;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 12px rgba(40, 167, 69, 0.18);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Make sure buttons styled full-width inside forms extend cleanly */
+form button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Form box variant buttons (such as the custom password or logout triggers) */
+.form-box button {
+    background-color: #0052cc;
+    box-shadow: 0 4px 6px rgba(0, 82, 204, 0.12);
+}
+
+.form-box button:hover {
+    background-color: #0041a3;
+    box-shadow: 0 6px 12px rgba(0, 82, 204, 0.18);
+}
+
+/* Handles styling for anchor links enclosing buttons */
+a button {
+    text-decoration: none;
+}

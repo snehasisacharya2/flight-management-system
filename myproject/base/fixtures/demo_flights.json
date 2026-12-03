@@ -1,0 +1,1 @@
+[{"model":"base.flight","pk":1,"fields":{"company":"QuickSky Demo","name":"Eastern Express","number":101,"from_place":"Kolkata","to_place":"Bengaluru","date":"2030-01-15","time":"09:30:00","price":4500}}]

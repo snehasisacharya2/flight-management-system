@@ -1,0 +1,33 @@
+{% extends 'main.html' %}
+
+{% block content %}
+
+<h2>Available Flights</h2>
+
+{% for flight in flights %}
+
+<div class="card">
+    <h3>{{ flight.company }}</h3>
+
+    <p>{{ flight.name }} | Flight No: {{ flight.number }}</p>
+
+    <p><b>From:</b> {{ flight.from_place }}</p>
+    <p><b>To:</b> {{ flight.to_place }}</p>
+
+    <p><b>Date:</b> {{ flight.date }}</p>
+    <p><b>Time:</b> {{ flight.time }}</p>
+
+    <p><b>Price:</b> ₹{{ flight.price }}</p>
+    <a href="{% url 'booking' flight.id %}">
+    <button>Book Now</button>
+    </a>
+
+</div>
+
+<br>
+
+{% empty %}
+    <p>No flights available</p>
+{% endfor %}
+
+{% endblock %}

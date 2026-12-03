@@ -1,0 +1,24 @@
+{% extends 'main.html' %}
+
+{% block content %}
+
+<h2>Select Flight to Book</h2>
+
+{% for flight in flights %}
+
+<div class="card">
+    <h3>{{ flight.company }}</h3>
+
+    <p>{{ flight.name }} | {{ flight.number }}</p>
+
+    <p>From: {{ flight.from_place }}</p>
+    <p>To: {{ flight.to_place }}</p>
+
+    <a href="{% url 'booking' flight.id %}">
+        <button>Book Now</button>
+    </a>
+</div>
+
+{% endfor %}
+
+{% endblock %}
