@@ -4,6 +4,16 @@ A Django class project that models a flight booking workflow. Visitors can brows
 
 Built with Python, Django, SQLite, Django templates, and CSS.
 
+## Screenshots
+
+**Available flights**
+
+![QuickSky Flights listing showing the route, departure date and time, price, and Book Now button](docs/available-flights.png)
+
+**Add a flight in Django admin**
+
+![Django admin form for creating a flight with route, schedule, and price fields](docs/admin-add-flight.png)
+
 ## Run locally
 
 With Python 3.14 installed, open PowerShell in the repository folder and run:
